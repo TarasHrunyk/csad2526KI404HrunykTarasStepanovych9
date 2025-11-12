@@ -9,7 +9,7 @@ find_package(Threads REQUIRED)
 
 include(FetchContent)
 
-# Примусово будувати googletest з тією ж CRT, що і решта проєкту (динамічна /MD)
+
 set(gtest_force_shared_crt ON CACHE BOOL "Use shared CRT for googletest" FORCE)
 
 find_package(GTest QUIET)
