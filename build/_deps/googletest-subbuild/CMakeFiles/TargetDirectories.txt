@@ -1,0 +1,3 @@
+D:/csad2526KI404HrunykTarasStepanovych9/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+D:/csad2526KI404HrunykTarasStepanovych9/build/_deps/googletest-subbuild/CMakeFiles/ALL_BUILD.dir
+D:/csad2526KI404HrunykTarasStepanovych9/build/_deps/googletest-subbuild/CMakeFiles/ZERO_CHECK.dir
